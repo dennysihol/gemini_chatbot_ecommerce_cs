@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gemini AI Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img class="logo" src="logo.png" alt="Stevia logo" />
+      <div class="title-row">
+        <h1>Toko Stevia Chatbot</h1>
+        <button id="dark-mode-toggle">🌙</button>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-label">FAQ:</div>
+      <div class="faq-buttons">
+        <button type="button" class="faq-btn" data-msg="Apa saja tipe produk yang tersedia?">Tipe Produk</button>
+        <button type="button" class="faq-btn" data-msg="Bagaimana status stok produk?">Stok Produk</button>
+        <button type="button" class="faq-btn" data-msg="Berapa harga produk?">Harga Produk</button>
+      </div>
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+    <form id="chat-form">
+      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
